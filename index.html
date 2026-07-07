@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mohamed Nizar S - Professional Portfolio. Full Stack Developer specializing in Java, JavaScript, and Python. Build premium and secure web applications.">
+    <title>Mohamed Nizar S | Full Stack Developer Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas for Interactive Particles -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Floating Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">MOHAMED <span>NIZAR</span></a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="hero-content">
+            <div class="hero-badge">Available for Roles</div>
+            <h1 class="hero-title">Hi, I'm <span class="gradient-text">Mohamed Nizar S</span></h1>
+            <h2 class="hero-subtitle">I build <span class="typewriter" id="typewriter-text" data-words='["Full Stack Applications", "Secure Web Features", "Responsive Web Experiences"]'></span><span class="cursor">|</span></h2>
+            <p class="hero-description">
+                A passionate Full Stack Developer with an MCA, hands-on experience in building secure, modern web systems, and a drive to build scalable software solutions.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Work <i class="fa-solid fa-arrow-down"></i></a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+            <div class="hero-socials">
+                <a href="https://github.com/mdnizar05" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com/in/mohamed-nizar-s" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="mailto:mdnizar05@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="avatar-glow-container">
+                <div class="avatar-glow"></div>
+                <div class="avatar-content">
+                    <i class="fa-solid fa-code avatar-icon"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Interactive Terminal Section -->
+    <section class="terminal-section container">
+        <div class="section-header">
+            <span class="section-tag">Interactive Console</span>
+            <h2 class="section-title">Nizar's Developer Console</h2>
+        </div>
+        <div class="terminal-window">
+            <div class="terminal-header">
+                <div class="terminal-buttons">
+                    <span class="btn-dot close"></span>
+                    <span class="btn-dot minimize"></span>
+                    <span class="btn-dot maximize"></span>
+                </div>
+                <div class="terminal-title">nizar@desktop:~</div>
+                <div class="terminal-action-icons">
+                    <i class="fa-solid fa-terminal"></i>
+                </div>
+            </div>
+            <div class="terminal-body" id="terminal-body">
+                <div class="terminal-line">Welcome to Mohamed Nizar's interactive terminal.</div>
+                <div class="terminal-line">Type <span class="highlight">help</span> to view all available commands.</div>
+                <div class="terminal-line blank"></div>
+                <div class="terminal-output-container" id="terminal-output"></div>
+                <div class="terminal-input-line">
+                    <span class="terminal-prompt">guest@nizar-dev:~$</span>
+                    <input type="text" id="terminal-input" autocomplete="off" autofocus placeholder="Type a command...">
+                </div>
+            </div>
+            <div class="terminal-shortcuts">
+                <span class="shortcut" onclick="runShortcut('about')">about</span>
+                <span class="shortcut" onclick="runShortcut('skills')">skills</span>
+                <span class="shortcut" onclick="runShortcut('projects')">projects</span>
+                <span class="shortcut" onclick="runShortcut('experience')">experience</span>
+                <span class="shortcut" onclick="runShortcut('clear')">clear</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section container scroll-reveal">
+        <div class="about-grid">
+            <div class="about-info">
+                <span class="section-tag">Who I Am</span>
+                <h2 class="section-title">About Me</h2>
+                <p>
+                    I am a Full Stack Developer (Fresher) who recently graduated with a <strong>Master of Computer Applications (MCA)</strong> from SRM Institute of Science and Technology, maintaining a strong CGPA of <strong>8.65</strong>. 
+                </p>
+                <p>
+                    My experience ranges from developing secure full-stack web applications with authentication mechanisms to designing data pipelines and interactive motorsport analytics dashboards. I am deeply interested in modern web frameworks, databases, and building smooth user experiences that look great and run efficiently.
+                </p>
+                <div class="education-cards">
+                    <div class="edu-card">
+                        <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="edu-details">
+                            <h3>Master of Computer Applications</h3>
+                            <p class="edu-meta">SRM Institute of Science and Technology | 2024 - 2026</p>
+                            <span class="edu-score">CGPA: 8.65</span>
+                        </div>
+                    </div>
+                    <div class="edu-card">
+                        <div class="edu-icon"><i class="fa-solid fa-university"></i></div>
+                        <div class="edu-details">
+                            <h3>Bachelor of Computer Applications</h3>
+                            <p class="edu-meta">Mohamed Sathak College | 2020 - 2023</p>
+                            <span class="edu-score">CGPA: 6.67</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-stats-card glass-card">
+                <h3>Certifications & Accomplishments</h3>
+                <ul class="cert-list">
+                    <li>
+                        <i class="fa-solid fa-certificate cert-icon"></i>
+                        <div>
+                            <h4>Java Full Stack Development</h4>
+                            <p>Comprehensive training in Java Core, Servlets, JSP, and DBMS.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-certificate cert-icon"></i>
+                        <div>
+                            <h4>Social Media Analytics Internship</h4>
+                            <p>Practical application of Python and data modeling at Tieke.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-certificate cert-icon"></i>
+                        <div>
+                            <h4>Deloitte Technology Job Simulation</h4>
+                            <p>Completed tech simulation via Forage, gaining insight into enterprise workflows.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="skills-section container scroll-reveal">
+        <div class="section-header center">
+            <span class="section-tag">My Expertise</span>
+            <h2 class="section-title">Technical Skills</h2>
+        </div>
+        <div class="skills-grid">
+            <!-- Languages -->
+            <div class="skills-category-card glass-card">
+                <div class="category-header">
+                    <i class="fa-solid fa-terminal category-icon"></i>
+                    <h3>Languages</h3>
+                </div>
+                <div class="skills-list">
+                    <div class="skill-item"><span class="skill-dot"></span> Java</div>
+                    <div class="skill-item"><span class="skill-dot"></span> JavaScript (ES6+)</div>
+                    <div class="skill-item"><span class="skill-dot"></span> Python (Basic)</div>
+                    <div class="skill-item"><span class="skill-dot"></span> HTML5 / CSS3</div>
+                </div>
+            </div>
+
+            <!-- Frontend -->
+            <div class="skills-category-card glass-card">
+                <div class="category-header">
+                    <i class="fa-solid fa-laptop-code category-icon"></i>
+                    <h3>Frontend</h3>
+                </div>
+                <div class="skills-list">
+                    <div class="skill-item"><span class="skill-dot"></span> DOM Manipulation</div>
+                    <div class="skill-item"><span class="skill-dot"></span> Responsive Web Design</div>
+                    <div class="skill-item"><span class="skill-dot"></span> CSS Flexbox & Grid</div>
+                </div>
+            </div>
+
+            <!-- Backend & Database -->
+            <div class="skills-category-card glass-card">
+                <div class="category-header">
+                    <i class="fa-solid fa-server category-icon"></i>
+                    <h3>Backend & DB</h3>
+                </div>
+                <div class="skills-list">
+                    <div class="skill-item"><span class="skill-dot"></span> Java Web Dev</div>
+                    <div class="skill-item"><span class="skill-dot"></span> Object-Oriented (OOP)</div>
+                    <div class="skill-item"><span class="skill-dot"></span> MySQL</div>
+                    <div class="skill-item"><span class="skill-dot"></span> SQL Query Optimization</div>
+                </div>
+            </div>
+
+            <!-- Core CS & Tools -->
+            <div class="skills-category-card glass-card">
+                <div class="category-header">
+                    <i class="fa-solid fa-cubes category-icon"></i>
+                    <h3>Concepts & Tools</h3>
+                </div>
+                <div class="skills-list">
+                    <div class="skill-item"><span class="skill-dot"></span> Data Structures & Algorithms</div>
+                    <div class="skill-item"><span class="skill-dot"></span> SDLC Methodologies</div>
+                    <div class="skill-item"><span class="skill-dot"></span> Git & GitHub</div>
+                    <div class="skill-item"><span class="skill-dot"></span> VS Code & Debugging</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section container scroll-reveal">
+        <div class="section-header">
+            <span class="section-tag">Featured Work</span>
+            <h2 class="section-title">Projects I've Built</h2>
+        </div>
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card glass-card">
+                <div class="project-badge">Major Project</div>
+                <div class="project-content">
+                    <div class="project-header-row">
+                        <i class="fa-solid fa-fingerprint project-icon"></i>
+                        <span class="project-date">Jan 2025 - May 2026</span>
+                    </div>
+                    <h3>Smart Online Attendance System</h3>
+                    <p class="project-desc">
+                        A secure, full-stack attendance management system substituting traditional paper methods with a mobile-responsive dashboard for Students, Teachers, and Admins.
+                    </p>
+                    <ul class="project-highlights">
+                        <li><i class="fa-solid fa-circle-check"></i> Integrated OTP and secure verification mechanisms preventing proxies.</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Enforced IP-based campus-network restrictions for security.</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Role-specific modules, subject allocation, and real-time live reporting.</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>MySQL</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card glass-card">
+                <div class="project-badge">Analytics Dashboard</div>
+                <div class="project-content">
+                    <div class="project-header-row">
+                        <i class="fa-solid fa-gauge-high project-icon"></i>
+                        <span class="project-date">Jul 2024 - Nov 2024</span>
+                    </div>
+                    <h3>XR1: The Reign of Racegrid</h3>
+                    <p class="project-desc">
+                        A cloud-based motorsport analytics dashboard that transforms raw telemetry data into real-time race-strategy insights.
+                    </p>
+                    <ul class="project-highlights">
+                        <li><i class="fa-solid fa-circle-check"></i> Streamlined telemetry insights for tires, pit-stops, and incidents.</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Programmed anomaly detection and predictive race-strategy models.</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Engineered end-to-end data pipeline with Pandas, NumPy, and Seaborn.</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Streamlit</span>
+                        <span>Pandas</span>
+                        <span>NumPy</span>
+                        <span>Matplotlib</span>
+                        <span>Seaborn</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section (Timeline) -->
+    <section id="experience" class="experience-section container scroll-reveal">
+        <div class="section-header center">
+            <span class="section-tag">My Journey</span>
+            <h2 class="section-title">Work Experience</h2>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">Jun 2025 - Jul 2025</div>
+                <div class="timeline-content glass-card">
+                    <span class="job-role">Social Media Analytics Intern</span>
+                    <span class="job-company">Tieke</span>
+                    <p class="job-location"><i class="fa-solid fa-location-dot"></i> Chennai, Tamil Nadu</p>
+                    <ul class="job-tasks">
+                        <li>Analyzed engagement datasets of 10,000+ data points to surface audience trends, informing campaign strategy.</li>
+                        <li>Developed automated dashboards, reducing manual reporting time by ~40% for faster and more accurate decision-making.</li>
+                        <li>Improved workflow efficiency by writing scripts that automated repetitive data-cleaning processes.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section container scroll-reveal">
+        <div class="contact-grid">
+            <div class="contact-info-panel">
+                <span class="section-tag">Let's Connect</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="contact-intro">
+                    Have an interesting project, job opportunity, or just want to chat about web development? Drop me a message!
+                </p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <span>Email</span>
+                            <a href="mailto:mdnizar05@gmail.com">mdnizar05@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <span>Phone</span>
+                            <a href="tel:+916383007267">+91 6383007267</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <span>Location</span>
+                            <p>Chennai, Tamil Nadu, India</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form-panel glass-card">
+                <form id="contact-form" onsubmit="handleContactSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required placeholder="Hello Mohamed, I'd like to collaborate..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">
+                        Send Message <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                    <div class="form-status" id="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-links">
+                <a href="https://github.com/mdnizar05" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="https://linkedin.com/in/mohamed-nizar-s" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
